@@ -7,6 +7,7 @@ It is written for linux and uses python 3.x
 Content:
 * src/
 * run.py
+    
     python3 run.py
 
 ### [Hint]
