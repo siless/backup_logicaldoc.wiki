@@ -4,7 +4,7 @@ The program is very easy to use.
 It is written for linux and uses python 3.x
 
 ### [Run program]
-python3 run.py
+    python3 run.py
 
 ### [Hint]
 I am using an own logicaldoc daemon to control my software. My program uses commands to control logicaldoc.
