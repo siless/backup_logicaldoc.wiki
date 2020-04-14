@@ -4,6 +4,9 @@ The program is very easy to use.
 It is written for linux and uses python 3.x
 
 ### [Run program]
+Content:
+* src/
+* run.py
     python3 run.py
 
 ### [Hint]
