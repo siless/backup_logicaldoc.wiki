@@ -41,3 +41,4 @@ File: %LOGICALDOC_HOME%/conf/context.properties
     jdbc.password
     index.dir
     conf.plugindir 
+    store.1.dir
