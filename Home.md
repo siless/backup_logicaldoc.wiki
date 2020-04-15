@@ -12,8 +12,8 @@ clone the repo and start the program. Beware of adding the values in ./src/conf/
 Logs are safed in ./src/logs/*.log. Each file has its own purpose. Log levels are debug, info, warn.
 
 ### [Hint]
-I am using an own logicaldoc daemon to control my software. My program uses commands to control logicaldoc.
-If you like to control it to , here is my logicaldocd.service
+I am using an own logicaldoc daemon to control my software. My program uses the logicaldoc script commands.
+If you like to control it too, here is my logicaldocd.service
 
     [Unit]
     Description=Logical Doc daemon
@@ -28,3 +28,16 @@ If you like to control it to , here is my logicaldocd.service
 
     [Install]
     WantedBy=multi-user.target
+
+### [Connection issues]
+The backup restores all values and files to the new location but internal configs stay the same. If you have connection problems (logicaldoc <-> db) after restoring your backup, maybe your credentials will be a problem. 
+Reference: https://wiki.logicaldoc.com/wiki/Server_Migration
+Check the values below.
+
+File: %LOGICALDOC_HOME%/conf/context.properties
+
+    jdbc.url
+    jdbc.username
+    jdbc.password
+    index.dir
+    conf.plugindir 
